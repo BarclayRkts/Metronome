@@ -1,0 +1,162 @@
+{
+  "33a94088-8bca-4f63-a4ca-fbe6025bc847": {
+    "title": "Fast Car",
+    "artist": "Tracy Chapman",
+    "bpm": 104,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/278ff5f9-4727-4543-81aa-bcbd714a5127/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "58be167c-2cfb-4e42-a6c7-23c4e850ef8f": {
+    "title": "Horse With No Name",
+    "artist": "America",
+    "bpm": 123,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/880150e0-bd32-4ced-81c4-782b0514eb85/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "17b3b6f6-64ce-4ceb-8a11-7afdae6fa9a9": {
+    "title": "Knockin' on Heaven's Door",
+    "artist": "Bob Dylan",
+    "bpm": 69,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/ee3c1c85-4899-4686-a320-e58ab16a4812/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "881eb044-6581-4942-a107-8b7ee970a1d2": {
+    "title": "Zombie",
+    "artist": "The Cranberries",
+    "bpm": 82,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/088f2503-d79b-3ecd-a603-1f47f2204e79/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "2bfb5b45-811d-446a-bcb9-749e4e841428": {
+    "title": "Bad Moon Rising",
+    "artist": "CCR",
+    "bpm": 90,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/3e0708c2-2615-46c5-9c71-085732168925/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "5ac2076d-2a1e-472f-a63e-2c15f1a526ef": {
+    "title": "Wish You Were Here",
+    "artist": "Pink Floyd",
+    "bpm": 60,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/0107293a-5518-3560-868f-001007293a55/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "b41a6662-c5b8-4d9f-a707-57286ee52839": {
+    "title": "Seven Nation Army",
+    "artist": "White Stripes",
+    "bpm": 124,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/32219762-1c1f-41df-42f4-7a6121427a1e/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "a5d7dc73-b58f-4025-b10b-f26fa4be0211": {
+    "title": "Sweet Home Alabama",
+    "artist": "Lynyrd Skynyrd",
+    "bpm": 98,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/a56110f0-c088-4901-6142-7a1e0958b4e0/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "25218291-7845-46f2-a945-5623d049f0a5": {
+    "title": "Stay With Me",
+    "artist": "Sam Smith",
+    "bpm": 84,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/c5553e11-76b5-4921-b5d9-2135017042c5/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "f6aea2a2-7f61-4f14-9e01-e26f348ae5a7": {
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "bpm": 87,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/f0814f3b-50c3-132e-0e5a-87850814f3b5/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "98f39fcb-b394-497c-a47c-958669f43a98": {
+    "title": "Amazing Grace",
+    "artist": "Traditional",
+    "bpm": 75,
+    "time_signature": 3,
+    "cover_url": "https://coverartarchive.org/release/c5f59092-80d9-46d2-a745-3006d6280d96/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "b8f1f2bd-54af-4efc-b2b5-78152569f663": {
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "bpm": 63,
+    "time_signature": 12,
+    "cover_url": "https://coverartarchive.org/release/ba5db46f-4b83-48ef-b602-7e6f96ba5db4/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "48f3e3de-5aa1-4fc3-ac9b-7089fd1c3d28": {
+    "title": "Hallelujah",
+    "artist": "Jeff Buckley",
+    "bpm": 56,
+    "time_signature": 6,
+    "cover_url": "https://coverartarchive.org/release/b184ef47-e620-431c-b51d-655f0bb184ef/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "a85987ce-34dd-4df8-b18b-066262bb2137": {
+    "title": "Leaving on a Jet Plane",
+    "artist": "John Denver",
+    "bpm": 125,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/08253a61-d198-46a7-98a2-80c408253a61/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "94b2ea3f-dd39-4870-a39d-7986728410e3": {
+    "title": "Free Fallin'",
+    "artist": "Tom Petty",
+    "bpm": 84,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/0030960d-740f-4952-f416-c875d0030960/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "0373fdf1-920f-4a23-9fed-0fe5af5125eb": {
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "bpm": 71,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/019808d4-8443-49c2-794c-48f2a019808d/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "cbacc705-021a-4465-b982-2bf78d81e9d3": {
+    "title": "Love Me Do",
+    "artist": "The Beatles",
+    "bpm": 148,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/29243485-7416-4346-2d7c-570f72924348/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "184ad655-cc0a-4c8e-8efd-cd6320fc12eb": {
+    "title": "Brown Eyed Girl",
+    "artist": "Van Morrison",
+    "bpm": 151,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/063f25c7-8a05-4f17-12a8-1387d063f25c/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "2bf10bcf-07b9-4c4f-9c4c-64c2594e839e": {
+    "title": "Wild Thing",
+    "artist": "The Troggs",
+    "bpm": 102,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/61730046-b0d9-4124-237d-6e4956173004/front-500.jpg",
+    "difficulty": "Beginner"
+  },
+  "a632e944-a640-4984-bf14-8109f5320056": {
+    "title": "Stand By Me",
+    "artist": "Ben E. King",
+    "bpm": 118,
+    "time_signature": 4,
+    "cover_url": "https://coverartarchive.org/release/90772274-9360-45a9-6ca7-6e8289077227/front-500.jpg",
+    "difficulty": "Beginner"
+  }
+}
